@@ -1,0 +1,120 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^u-(.*)": "@/components/u-$1/u-$1.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "启事墙"
+      }
+    },
+    {
+      "path": "pages/notice/detail",
+      "style": {
+        "navigationBarTitleText": "启事详情"
+      }
+    },
+    {
+      "path": "pages/notice/publish",
+      "style": {
+        "navigationBarTitleText": "发布启事"
+      }
+    },
+    {
+      "path": "pages/user/center",
+      "style": {
+        "navigationBarTitleText": "个人中心"
+      }
+    },
+    {
+      "path": "pages/user/login",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    },
+    {
+      "path": "pages/user/profile",
+      "style": {
+        "navigationBarTitleText": "编辑资料"
+      }
+    },
+    {
+      "path": "pages/auth/confirm",
+      "style": {
+        "navigationBarTitleText": "授权确认"
+      }
+    },
+    {
+      "path": "pages/apply/send",
+      "style": {
+        "navigationBarTitleText": "申请认识"
+      }
+    },
+    {
+      "path": "pages/member/index",
+      "style": {
+        "navigationBarTitleText": "会员中心"
+      }
+    },
+    {
+      "path": "pages/user/records",
+      "style": {
+        "navigationBarTitleText": "查看记录"
+      }
+    },
+    {
+      "path": "pages/user/applies",
+      "style": {
+        "navigationBarTitleText": "申请记录"
+      }
+    },
+    {
+      "path": "pages/notice/manage",
+      "style": {
+        "navigationBarTitleText": "我的启事"
+      }
+    },
+    {
+      "path": "pages/user/elder",
+      "style": {
+        "navigationBarTitleText": "长辈模式"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "缘托",
+    "navigationBarBackgroundColor": "#FFF7F0",
+    "backgroundColor": "#F5F5F5"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#E8784A",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "启事墙",
+        "iconPath": "static/img/tab-home.png",
+        "selectedIconPath": "static/img/tab-home-active.png"
+      },
+      {
+        "pagePath": "pages/notice/publish",
+        "text": "发布",
+        "iconPath": "static/img/tab-publish.png",
+        "selectedIconPath": "static/img/tab-publish-active.png"
+      },
+      {
+        "pagePath": "pages/user/center",
+        "text": "我的",
+        "iconPath": "static/img/tab-user.png",
+        "selectedIconPath": "static/img/tab-user-active.png"
+      }
+    ]
+  }
+}
